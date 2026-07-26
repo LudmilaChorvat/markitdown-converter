@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+
+# Archivos generados
+Entrada/
+Salida/
+
+# Logs
+*.log
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc

@@ -1,0 +1,19 @@
+{
+    "entrada": "Entrada",
+    "salida": "Salida",
+
+    "categorias":
+    [
+        "papers",
+        "otros"
+    ],
+
+    "extensiones":
+    [
+        ".pdf",
+        ".docx",
+        ".pptx"
+    ],
+
+    "forzar" : false
+}
